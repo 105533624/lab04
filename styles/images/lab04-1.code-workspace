@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../../lab04-1"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "lab04-1",
+		"liveServer.settings.port": 5501
+	}
+}
